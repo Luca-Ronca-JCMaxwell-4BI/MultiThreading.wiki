@@ -11,8 +11,13 @@ Un **Monitor** è un oggetto capace di controllare l'interazione tra vari Thread
 I metodi **synchronized** sono metodi, appartenenti alla classe del Monitor, che gestiscono l'interazione tra i Thread mettendo a disposizione le risorse del Monitor senza che si verifichino conflitti.
 
 ## Risultato dell'esercizio 2
-![Esecuzione del programma](https://github.com/Luca-Ronca-JCMaxwell-4BI/MultiThreading/blob/master/Run-2.JPG)
+E' possibile notare che questa variante può stampare 2 diversi Punteggi, **PunteggioSync** (calcolato con un metodo synchronized) e **PunteggioNoSync** (calcolato con un metodo non synchronized).
 
-E' possibile notare che questa variante stampa 2 Punteggi, **PunteggioSync** (calcolato con un metodo synchronized) e **PunteggioNoSync** (calcolato con un metodo normale).
+![Esecuzione del programma con metodo synchronized](https://github.com/Luca-Ronca-JCMaxwell-4BI/MultiThreading/blob/master/Run-2%20Sync.JPG)
 
-I risultati sono diversi in quanto nel **metodo synchronized** non si sono verificati conflitti tra i Thread, riuscendo  a calcolare il esattamente il numero di volte in cui il Thread "TAC" è stato stampato prima di "TOE", mentre nel caso del **metodo normale** il risultato è errato, perché mentre i Thread cercavano di accedere al metodo sono entrati in conflitto, provocando errori.
+
+I risultati sono diversi in quanto nel **metodo synchronized** non si sono verificati conflitti tra i Thread, riuscendo  a calcolare il esattamente il numero di volte in cui il Thread "TAC" è stato stampato prima di "TOE"; 
+
+![Esecuzione del programma con metodo non synchronized](https://github.com/Luca-Ronca-JCMaxwell-4BI/MultiThreading/blob/master/Run-2%20NoSync.JPG)
+
+Mentre nel caso del **metodo non Synchronized** il risultato è errato, perché mentre i Thread cercavano di accedere al metodo sono entrati in conflitto, provocando errori.
