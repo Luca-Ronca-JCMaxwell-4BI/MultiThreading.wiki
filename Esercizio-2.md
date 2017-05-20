@@ -2,7 +2,7 @@
 ## Esercizio 2:
 Grazie a questo esercizio ho imparato:
 - cos'è e come funziona un **Moitor**;
-- la differenza tra metodi **synchronized** e non **synchronyzed**;
+- la differenza tra metodi **synchronized** e **non synchronyzed**;
 
 ### Cos'è un Monitor
 Un **Monitor** è un oggetto capace di controllare l'interazione tra vari Thread ed è anche in grado di condividere risorse con essi.
