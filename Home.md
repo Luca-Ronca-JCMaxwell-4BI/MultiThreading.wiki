@@ -1,10 +1,10 @@
 # MultiThreading 
 ## Esercizio 1:
 Grazie a questo esercizio ho imparato:
-- cos'è un thread;
-- come dichiarare e creare un thread;
-- a eseguire operazioni su un thread;
-- come creare dei numeri casuali compresi tra 2 estremi in java;
+- cos'è un **Thread**;
+- come **dichiarare** e **creare** un Thread;
+- a eseguire **operazioni** su un Thread;
+- come creare dei **numeri casuali** compresi tra 2 estremi in java;
 
 ### Cos'è un thread
 Un thread è una divisione di un programma in sottoprogrammi che possono essere eseguiti contemporaneamente al programma principale.
