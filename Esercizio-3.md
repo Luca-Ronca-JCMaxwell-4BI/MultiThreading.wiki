@@ -6,7 +6,7 @@ Grazie a questo esercizio ho imparato:
 - cos'è una variabile **enum**.
 
 ### La funzione wait()
-La funzione **wait()** fa in modo che il thread corrente abbandoni il monitor mettendosi in attesa finché qualche altro thread non richiama la funzione **notify()** o **notifiAll()**.
+La funzione **wait()** fa in modo che il thread corrente abbandoni il monitor mettendosi in attesa finché qualche altro thread non richiama la funzione **notify()** o **notifiAll()**. È un metodo bloccante quindi solleva l'eccezione InterruptedException.
 
 ### Le funzioni notify() e notifyAll()
 La funzione **notify()** richiama dallo stato di pausa il primo thread che ha richiamato la funzione **wait()** nel monitor.
